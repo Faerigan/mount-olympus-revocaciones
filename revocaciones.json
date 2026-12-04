@@ -1,7 +1,9 @@
 {
-  "emitida": "2026-12-03",
-  "firma": "Omg8x2iTLqo3hXfDZhQG04L/beiuJOj2pEo56bdR6gmvv35ObJRWuVr5xNpw2Fq85A7E7hS1pcJL0/XrWJHqBQ==",
+  "emitida": "2026-12-04",
+  "firma": "qpdwT+Uu0PqrdJrAX7SSqYxOpy3Lt2ex0NrDWYiXxcke761GnvkwW+0Zf6nfDHFhAJmWVUC+t+yd+b0PHfesAA==",
   "formato": 1,
-  "huellas": [],
-  "serie": 1
+  "huellas": [
+    "65bbdd04e9b1ab3896fbe2cf706088aee6cecca9a49bfbd75358440102b3088c"
+  ],
+  "serie": 2
 }
