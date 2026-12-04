@@ -21,5 +21,19 @@ La lista sólo puede **quitar** accesos; agregar a alguien exige una llave firma
 por el autor. La llave de firma se guarda fuera de línea y sólo el autor publica
 en este repositorio.
 
-Código: [Faerigan/mount-olympus](https://github.com/Faerigan/mount-olympus)
-(`src/mount_olympus/revocation/`). Licencia AGPL v3.
+## Descargas · Mount Olympus Lite
+
+Los instaladores (`MountOlympusLite_<versión>_windows.zip` y `_linux.zip`) están en
+[Releases](https://github.com/Faerigan/mount-olympus-revocaciones/releases). Para usarlos
+se necesita una llave personal, que se solicita al autor.
+
+`version.json` es el aviso de la última versión, **firmado** con la misma llave que la
+lista. MO Lite lo revisa al abrir y cada 30 minutos, y baja la versión nueva sólo desde
+estas Releases, comprobando el tamaño y el SHA-256 firmados.
+
+**Código fuente:** Mount Olympus se distribuye bajo la licencia AGPL v3. El repositorio
+del código aún no es público; quien reciba el programa puede pedir al autor, sin costo,
+una copia del código fuente de su versión (por el correo indicado en el `LEEME.txt` del
+zip o en el programa).
+
+La verificación de la lista está en el módulo `src/mount_olympus/revocation/` de ese código.

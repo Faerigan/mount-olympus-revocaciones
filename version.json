@@ -1,0 +1,20 @@
+{
+  "emitida": "2026-12-03",
+  "firma": "RkGEjJ7JXx1opXem8vy4NfndgrGX1M1dlSu2UKKW5VX1rQdSKUbKLr7GiUxZvAlkLU9jjpGZLfAgvRhaQklFBQ==",
+  "formato": 1,
+  "notas": "Primera versión pública de Mount Olympus Lite y HELIOS 3.5.0.",
+  "paquetes": {
+    "linux": {
+      "bytes": 365609678,
+      "sha256": "f41ba28a927e65daad614835f697fa68f86b7850899a41d0d02ac246c0b1173f",
+      "url": "https://github.com/Faerigan/mount-olympus-revocaciones/releases/download/v0.1.0/MountOlympusLite_0.1.0_linux.zip"
+    },
+    "windows": {
+      "bytes": 280056121,
+      "sha256": "5d971f11946fb4a48cd4cdf32af9592f4eacddfa7c112b7ee76d9b5f4f844b95",
+      "url": "https://github.com/Faerigan/mount-olympus-revocaciones/releases/download/v0.1.0/MountOlympusLite_0.1.0_windows.zip"
+    }
+  },
+  "tyc": "1.0",
+  "version": "0.1.0"
+}
